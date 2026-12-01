@@ -12,7 +12,7 @@ CREATE TABLE clean_retail_transactions (
 	customer_id INTEGER,
 	country TEXT,
 	transaction_type TEXT NOT NULL,
-	line_total NUMERIC (14, 4)
+	revenue NUMERIC (14, 4)
 );
 
 /* 
@@ -88,7 +88,7 @@ INSERT INTO clean_retail_transactions (
 	customer_id,
 	country,
 	transaction_type,
-	line_total
+	revenue
 )
 SELECT
 	invoice_no,
@@ -106,8 +106,8 @@ SELECT
 		WHEN unit_price = 0 THEN 'Zero-Value Transaction'
 		ELSE 'Sale'
 	END AS transaction_type,
-	-- calculate line_total
-	quantity * unit_price as line_total
+	-- calculate revenue per row
+	quantity * unit_price as revenue
 FROM cleaned;
 
 /*
@@ -170,8 +170,8 @@ SELECT
 	) AS missing_transaction_type,
 
 	COUNT(*) FILTER (
-		WHERE line_total IS NULL
-	) AS missing_line_total
+		WHERE revenue IS NULL
+	) AS missing_revenue
 FROM clean_retail_transactions;
 
 /*
