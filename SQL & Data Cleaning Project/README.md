@@ -18,7 +18,7 @@ The data quality assessment identified:
 - 5,268 duplicate rows
 - 1,454 rows with missing product descriptions
 - 135,080 rows with missing customer IDs
-- 9,288 cancelled transaction rows
+- 9,288 canceled transaction rows
 - 1,336 negative-quantity rows not marked as cancellations
 - 2,515 rows with a zero unit price
 
@@ -71,9 +71,9 @@ The results show that the highest-revenue product was not the product with the g
 
 ### Highest-Value Customers
 
-Customer 14646 generated the most net revenue at $279,489.02 and purchased the most units among the top customers. Customer 18102 ranked second with $256,438.49 in revenue and an average order value of $4,136.10.
+Customer 14646 generated the highest net revenue, $279,489.02, and purchased the most units among the top customers. Customer 18102 ranked second with $256,438.49 in revenue and an average order value of $4,136.10.
 
-Customer 12415 had the highest average order value among the top customers at $4,758.67, despite placing only 26 orders. In contrast, customer 14911 placed the most orders at 248 but had a llower average order value of $534.11. This shows that customer value came from both large purchases and frequent ordering.
+Customer 12415 had the highest average order value among the top customers at $4,758.67, despite placing only 26 orders. In contrast, customer 14911 placed the most orders at 248 but had a lower average order value of $534.11. This shows that customer value came from both large purchases and frequent ordering.
 
 ### Returns and Cancellations
 
