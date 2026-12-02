@@ -6,7 +6,7 @@ This project uses multiple linear regression to predict residential sale prices 
 
 ## Business Question
 
-How accurately can residential sale prices be predicted from a selected set of property characteristics, and which characteristics have the strongest relationships with price. 
+How accurately can residential sale prices be predicted from a selected set of property characteristics, and which characteristics have the strongest relationships with price? 
 
 ## Dataset
 
@@ -33,11 +33,11 @@ Dataset source: [House Prices: Advanced Regression Techniques](https://www.kaggl
 2. Assessed missing values and duplicate records.
 3. Explored sale-price distributions and feature relationships.
 4. Removed two influential outliers.
-5. Dummy encoded neighborhood and quality categories
+5. Dummy-encoded neighborhood and quality categories
 6. Evaluated multicollinearity using variance inflation factors.
 7. Fit an initial ordinary least squares regression model.
 8. Applied group-based backward selection.
-9. Evaluated the final model on held-out tests data.
+9. Evaluated the final model on held-out test data.
 10. Used HC3 robust standard errors after detecting heteroskedasticity.
 
 ## Feature Selection
