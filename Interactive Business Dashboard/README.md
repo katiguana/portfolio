@@ -8,17 +8,17 @@ This Tableau dashboard analyzes customer churn, engagement, loyalty, and revenue
 
 - KPI cards for customers, churn rate, revenue, average order total, loyalty, and engagement
 - Churn analysis by customer segment
-- Revenue comparisonn by region
+- Revenue comparison by region
 - Loyalty and engagement heatmap
 - Retention comparison by preferred channel
-- Filters for churn risk, age gropu, customer segment, and region
+- Filters for churn risk, age group, customer segment, and region
 
 ## Key Findings
 
 - The overall customer churn rate was 46.22%
 - Total revenue was approximately $254.4 million
 - Churn ranged from 18.68% to 61.37% across loyalty and engagement groups
-- Gold cusotmers with high engagement had the lowest churn rate
+- Gold customers with high engagement had the lowest churn rate
 - Bronze customers with low engagement had the highest churn rate
 
 ## Tools
@@ -30,7 +30,7 @@ This Tableau dashboard analyzes customer churn, engagement, loyalty, and revenue
 
 ## Dashboard Preview
 
-![Retail Customer Churn and Engagement Dashboard](//Interactive%20Business%20Dashboard/images/Dashboard_Screenshot.png)
+![Retail Customer Churn and Engagement Dashboard](//images/Dashboard_Screenshot.png)
 
 ## Purpose
 
