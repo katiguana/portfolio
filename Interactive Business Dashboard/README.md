@@ -30,7 +30,7 @@ This Tableau dashboard analyzes customer churn, engagement, loyalty, and revenue
 
 ## Dashboard Preview
 
-![Retail Customer Churn and Engagement Dashboard](//images/Dashboard_Screenshot.png)
+![Retail Customer Churn and Engagement Dashboard](//Interactive%20Business%20Dashboard/images/Dashboard_Screenshot.png)
 
 ## Purpose
 
